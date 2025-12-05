@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday My Love ❤️</title>
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #fff0f5;
+        color: #333;
+    }
+    h1, h2 {
+        text-align: center;
+        color: #d63384;
+    }
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+    .timeline {
+        margin: 30px auto;
+        padding: 20px;
+        border-left: 4px solid #d63384;
+    }
+    .event {
+        margin: 20px 0;
+        padding-left: 20px;
+    }
+    .event img {
+        width: 180px;
+        border-radius: 12px;
+        margin-top: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .section {
+        background: #ffe3ec;
+        padding: 20px;
+        margin: 30px 0;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .photos img {
+        width: 250px;
+        border-radius: 15px;
+        margin: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* POPUP */
+    #popup {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0,0,0,0.6);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        visibility: hidden;
+        z-index: 10;
+    }
+    #popupContent {
+        background: white;
+        padding: 30px;
+        width: 80%;
+        max-width: 400px;
+        text-align: center;
+        border-radius: 20px;
+        animation: pop 0.5s ease;
+    }
+    @keyframes pop {
+        0% { transform: scale(0.7); opacity: 0; }
+        100% { transform: scale(1); opacity: 1; }
+    }
+
+    .btn {
+        display: block;
+        text-align: center;
+        margin: 20px auto;
+        padding: 12px 25px;
+        background: #d63384;
+        color: white;
+        border-radius: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        text-decoration: none;
+    }
+
+    /* LOADING SCREEN */
+    #loadingScreen {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: #ffb6c1;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        z-index: 20;
+        animation: fadeOut 1s ease forwards;
+        animation-delay: 2.5s;
+    }
+
+    @keyframes fadeOut {
+        to { opacity: 0; visibility: hidden; }
+    }
+
+    .loaderText {
+        font-size: 32px;
+        font-weight: bold;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        animation: pulse 1.5s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); opacity: 0.7; }
+        50% { transform: scale(1.1); opacity: 1; }
+        100% { transform: scale(1); opacity: 0.7; }
+    }
+</style>
+
+<script>
+    window.onload = () => {
+        setTimeout(() => {
+            document.getElementById("popup").style.visibility = "visible";
+        }, 3000);
+    };
+
+    function closePopup() {
+        document.getElementById("popup").style.visibility = "hidden";
+    }
+</script>
+
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loadingScreen">
+    <div class="loaderText">Happy Birthday My Love ❤️</div>
+</div>
+
+<!-- POPUP -->
+<div id="popup">
+    <div id="popupContent">
+        <h2>🎉 Surprise My Love ❤️</h2>
+        <p>You are the most beautiful part of my life.  
+        Today is your day, and this little surprise is only for you! 💖</p>
+        <button class="btn" onclick="closePopup()">Open Your Gift 💝</button>
+    </div>
+</div>
+
+<h1>Happy Birthday My Love ❤️</h1>
+
+<div class="container">
+
+    <div class="section">
+        <h2>✨ Our Story</h2>
+        <p>
+        We first met on <b>11/03/2021</b> — a day I never knew would change my whole life.  
+        From that moment till today, my love for you has only grown stronger and deeper.  
+        You became my happiness, my safe place, and my forever person. ❤️
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>📸 Our Journey Together</h2>
+        <div class="timeline">
+
+            <!-- Replace image names -->
+            <div class="event">
+                <h3>✨ First Memories</h3>
+                <img src="photo1.jpg">
+            </div>
+
+            <div class="event">
+                <h3>🌸 Growing Closer</h3>
+                <img src="photo2.jpg">
+            </div>
+
+            <div class="event">
+                <h3>❤️ Special Days</h3>
+                <img src="photo3.jpg">
+            </div>
+
+            <div class="event">
+                <h3>💞 More Smiles</h3>
+                <img src="photo4.jpg">
+            </div>
+
+            <div class="event">
+                <h3>💕 Our Favourite Moments</h3>
+                <img src="photo5.jpg">
+            </div>
+
+            <div class="event">
+                <h3>✨ You & Me Forever</h3>
+                <img src="photo6.jpg">
+            </div>
+
+            <div class="event">
+                <h3>💗 Unforgettable Times</h3>
+                <img src="photo7.jpg">
+            </div>
+
+            <div class="event">
+                <h3>🌙 Late Night Memories</h3>
+                <img src="photo8.jpg">
+            </div>
+
+            <div class="event">
+                <h3>🎀 Cute Moments</h3>
+                <img src="photo9.jpg">
+            </div>
+
+            <div class="event">
+                <h3>💍 Forever Us</h3>
+                <img src="photo10.jpg">
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>💌 A Love Letter for You</h2>
+        <p>
+        My love,  
+        You are the softest chapter of my life, the warmest touch to my heart.  
+        Every day with you feels beautiful, meaningful, and full of love.  
+        I don’t know what I did to deserve someone like you,  
+        but I promise you this —  
+        I will love you today, tomorrow, and every day after that. ❤️  
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>🎁 Birthday Message</h2>
+        <p>
+        Happy Birthday, my jaan!  
+        May this year bring you endless happiness, success, and love.  
+        I’ll always be by your side — to support you, cherish you, and love you.  
+        You deserve every good thing in this world and even more.  
+        I love you endlessly. ❤️🎂  
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>💖 Why I Love You</h2>
+        <ul>
+            <li>Your smile makes my whole day better</li>
+            <li>You understand me like no one else</li>
+            <li>You love me in the softest way</li>
+            <li>Your heart is pure and beautiful</li>
+            <li>You make me want to be the best version of myself</li>
+            <li>Every moment with you feels special</li>
+            <li>You’re not just my love — you’re my home ❤️</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
